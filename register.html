@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashesi Attendance Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section aria-labelledby="register-heading">
+    <h2 id="register-heading">Registration</h2>
+
+    <!-- Registration Form -->
+    <form id="registerForm" onsubmit="return validateRegister()">
+        
+        <!-- Full Name -->
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" required>
+
+        <!-- Email -->
+        <label for="reg_email">Email:</label>
+        <input type="email" id="reg_email" required>
+
+        <!-- Password -->
+        <label for="reg_password">Password:</label>
+        <input type="password" id="reg_password" required minlength="6">
+
+        <!-- Role Selection -->
+        <label for="role">Role:</label>
+        <select id="role" aria-required="true" required>
+            <option value="">-- Select Role --</option>
+            <option value="Faculty">Faculty</option>
+            <option value="Intern">Intern</option>
+            <option value="Student">Student</option>
+        </select>
+
+        <button type="submit">Register</button>
+    </form>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

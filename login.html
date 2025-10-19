@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashesi Attendance Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation Placeholder for Future Integration -->
+<nav aria-label="Main Navigation">
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+</nav>
+
+<!-- Login Form -->
+<section aria-labelledby="login-heading">
+    <h2 id="login-heading">Login</h2>
+
+    <!-- Login Form with ARIA and HTML5 Validation -->
+    <form id="loginForm" onsubmit="return validateLogin()">
+        
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" aria-required="true" required>
+        
+        <!-- Password -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" aria-required="true" required minlength="6">
+        
+        <button type="submit">Login</button>
+    </form>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

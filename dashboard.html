@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Intern Dashboard - Ashesi Attendance</title>
+    <link rel="stylesheet" href="dashstyle.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav aria-label="Dashboard Navigation">
+    <ul class="nav-links">
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Sessions</a></li>
+        <li><a href="#">Reports</a></li>
+        <li><a href="#">Logout</a></li>
+    </ul>
+</nav>
+
+<!-- Main Dashboard Layout -->
+<main class="dashboard">
+
+    <!-- Sidebar -->
+    <aside>
+        <h3>Quick Actions</h3>
+        <button>+ Create Session</button>
+        <button>View Attendance Logs</button>
+        <button>Invite Observer</button> <!-- Includes auditor/observer idea -->
+    </aside>
+
+    <!-- Main Content -->
+    <section class="content">
+        <h2>Welcome, Faculty Intern</h2>
+        <p>Below is a list of your assigned courses:</p>
+
+        <!-- Placeholder where JSON Course Data will Display -->
+        <div id="courseList"></div>
+    </section>
+
+</main>
+
+<script src="dashjs.js"></script>
+</body>
+</html>

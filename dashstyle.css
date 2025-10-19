@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Navigation Styling */
+nav {
+    background-color: black;
+    padding: 10px;
+}
+
+nav .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+nav .nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+nav .nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Dashboard Layout Using Flexbox */
+.dashboard {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* Sidebar */
+aside {
+    width: 200px;
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+aside button {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Main Content */
+.content {
+    flex-grow: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* Responsive with Media Query */
+@media (max-width: 768px) {
+    .dashboard {
+        flex-direction: column;
+    }
+    aside {
+        width: 100%;
+    }
+}
